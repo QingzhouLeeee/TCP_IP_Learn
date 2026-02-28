@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "main.h": "c",
+        "system_clk.h": "c"
+    }
+}

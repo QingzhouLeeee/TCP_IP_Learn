@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug via ST-Link",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd", // 或openocd
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/Debug/TCP_IP_Learn.elf", 
+            "device": "STM32F767IGT6",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32f7x.cfg"
+            ],
+            "runToEntryPoint": "main",
+            //"preLaunchTask": "Build STM32",
+            "showDevDebugOutput": "none",
+            
+        }
+    ]
+}

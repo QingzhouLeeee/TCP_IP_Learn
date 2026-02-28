@@ -1,0 +1,3 @@
+D:/STM32Projects/TCP_IP_Learn/Core/Src/eth.c:52:6:MX_ETH_Init	8	static
+D:/STM32Projects/TCP_IP_Learn/Core/Src/eth.c:96:6:HAL_ETH_MspInit	64	static
+D:/STM32Projects/TCP_IP_Learn/Core/Src/eth.c:152:6:HAL_ETH_MspDeInit	16	static

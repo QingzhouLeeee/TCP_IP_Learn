@@ -1,0 +1,188 @@
+[
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\main.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\main.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/main.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/main.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\gpio.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\gpio.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/gpio.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/gpio.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\eth.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\eth.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/eth.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/eth.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\i2c.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\i2c.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/i2c.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/i2c.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\usart.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\usart.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/usart.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/usart.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\stm32f7xx_it.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\stm32f7xx_it.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/stm32f7xx_it.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/stm32f7xx_it.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\stm32f7xx_hal_msp.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\stm32f7xx_hal_msp.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/stm32f7xx_hal_msp.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/stm32f7xx_hal_msp.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\stm32f7xx_hal_timebase_tim.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\stm32f7xx_hal_timebase_tim.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/stm32f7xx_hal_timebase_tim.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/stm32f7xx_hal_timebase_tim.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\sysmem.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\sysmem.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/sysmem.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/sysmem.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o CMakeFiles\\TCP_IP_Learn.dir\\Core\\Src\\syscalls.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\syscalls.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/syscalls.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/Core/Src/syscalls.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -x assembler-with-cpp -MMD -MP -g -o CMakeFiles\\TCP_IP_Learn.dir\\startup_stm32f767xx.s.obj -c D:\\STM32Projects\\TCP_IP_Learn\\startup_stm32f767xx.s",
+  "file": "D:/STM32Projects/TCP_IP_Learn/startup_stm32f767xx.s",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/CMakeFiles/TCP_IP_Learn.dir/startup_stm32f767xx.s.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Core\\Src\\system_stm32f7xx.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Core\\Src\\system_stm32f7xx.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Core/Src/system_stm32f7xx.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f7xx.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_tim.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_tim.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_tim_ex.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_tim_ex.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_tim_ex.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_cortex.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_cortex.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_cortex.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_rcc.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_rcc.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_rcc_ex.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_rcc_ex.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_rcc_ex.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_flash.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_flash.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_flash_ex.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_flash_ex.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash_ex.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_flash_ex.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_gpio.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_gpio.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_gpio.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_dma.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_dma.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_dma_ex.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_dma_ex.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma_ex.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_dma_ex.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_pwr.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_pwr.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_pwr_ex.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_pwr_ex.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr_ex.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_pwr_ex.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_i2c.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_i2c.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_i2c_ex.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_i2c_ex.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c_ex.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_i2c_ex.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_exti.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_exti.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_exti.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_exti.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_eth.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_eth.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_eth.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_eth.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_uart.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_uart.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart.c.obj"
+},
+{
+  "directory": "D:/STM32Projects/TCP_IP_Learn/build/Debug",
+  "command": "D:\\CPPDEV~1\\142BCE~1.3RE\\bin\\AR19DD~1.EXE -DDEBUG -DSTM32F767xx -DUSE_HAL_DRIVER -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Core/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/STM32F7xx_HAL_Driver/Inc/Legacy -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32F7xx/Include -ID:/STM32Projects/TCP_IP_Learn/cmake/stm32cubemx/../../Drivers/CMSIS/Include  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O0 -g3 -std=gnu11 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_uart_ex.c.obj -c D:\\STM32Projects\\TCP_IP_Learn\\Drivers\\STM32F7xx_HAL_Driver\\Src\\stm32f7xx_hal_uart_ex.c",
+  "file": "D:/STM32Projects/TCP_IP_Learn/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart_ex.c",
+  "output": "D:/STM32Projects/TCP_IP_Learn/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F7xx_HAL_Driver/Src/stm32f7xx_hal_uart_ex.c.obj"
+}
+]
